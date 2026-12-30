@@ -1,0 +1,1611 @@
+
+
+***NON-SDNHop-CountShortestPath_5_100***
+Average Loss:0.037212874397821685
+Average Delay:1.5442880986946526
+Total Process Energy:0.004202820638134049
+Average Process time:7.987103237126488e-05
+Total Energy:110157.79700002522
+Total Size:11458400.0
+Number of Dead Nodes:3
+Lifetime:274.65086555480957
+
+***DelayShortestPath_5_100***
+Average Loss:0.024900465618462785
+Average Delay:1.5157567169206119
+Total Process Energy:0.004418584249949474
+Average Process time:8.717190220835475e-05
+Total Energy:121649.47900001226
+Total Size:11855200.0
+Number of Dead Nodes:2
+Lifetime:208.4967622756958
+
+***PathShortestPath_5_100***
+Average Loss:0.05481020942408377
+Average Delay:1.559341553365022
+Total Process Energy:0.004129417539266978
+Average Process time:6.679559645021796e-05
+Total Energy:91860.07800001402
+Total Size:9779200.0
+Number of Dead Nodes:2
+Lifetime:124.49009895324707
+
+***EnergyShortestPath_5_100***
+Average Loss:0.05488016672455714
+Average Delay:1.5889410605870202
+Total Process Energy:0.004251360426074073
+Average Process time:4.868802615859544e-05
+Total Energy:67433.51900000461
+Total Size:6909600.0
+Number of Dead Nodes:1
+Lifetime:96.8525185585022
+
+***LossShortestPath_5_100***
+Average Loss:0.06830317413230495
+Average Delay:1.5577355408580016
+Total Process Energy:0.004040566597448442
+Average Process time:7.199674922446511e-05
+Total Energy:98452.08300002148
+Total Size:10787200.0
+Number of Dead Nodes:2
+Lifetime:163.8391396999359
+
+***SDNHopCountShortestPath_5_100***
+Average Loss:0.0679208620385091
+Average Delay:1.5358733782416818
+Total Process Energy:0.003988252958841213
+Average Process time:5.986761639912657e-05
+Total Energy:81244.35500000774
+Total Size:9057600.0
+Number of Dead Nodes:2
+Lifetime:164.55661630630493
+
+***DelayShortestPath_5_100***
+Average Loss:0.02835930706976122
+Average Delay:1.4707040029245402
+Total Process Energy:0.004209551200588127
+Average Process time:8.314875868732989e-05
+Total Energy:115229.33700002095
+Total Size:11960800.0
+Number of Dead Nodes:1
+Lifetime:277.8315577507019
+
+***NON-SDNHop-CountShortestPath_5_100***
+Average Loss:0.06491540516473732
+Average Delay:1.537376083133754
+Total Process Energy:0.003990739091718655
+Average Process time:6.138652512627411e-05
+Total Energy:80651.21600000754
+Total Size:8984000.0
+Number of Dead Nodes:2
+Lifetime:164.26624608039856
+
+***EnergyShortestPath_5_100***
+Average Loss:0.054834377797672335
+Average Delay:1.5980863464325605
+Total Process Energy:0.004305953446732556
+Average Process time:5.112329618907318e-05
+Total Energy:70939.27800000458
+Total Size:7148800.0
+Number of Dead Nodes:1
+Lifetime:98.54730653762817
+
+***SDNHopCountShortestPath_5_100***
+Average Loss:0.06474121180003532
+Average Delay:1.5380886245688818
+Total Process Energy:0.0039973502914679585
+Average Process time:6.086402220572602e-05
+Total Energy:81491.65800000796
+Total Size:9057600.0
+Number of Dead Nodes:2
+Lifetime:168.79960942268372
+
+***NON-SDNHop-CountShortestPath_5_100***
+Average Loss:0.06699029126213592
+Average Delay:1.5358706793094086
+Total Process Energy:0.003989673433362758
+Average Process time:6.0481667042422057e-05
+Total Energy:81340.40300000795
+Total Size:9064000.0
+Number of Dead Nodes:2
+Lifetime:168.47719168663025
+
+***PathShortestPath_5_100***
+Average Loss:0.03610749378477566
+Average Delay:1.52718374875656
+Total Process Energy:0.0041952172368889965
+Average Process time:7.854397638162073e-05
+Total Energy:64811.437000003214
+Total Size:6757600.0
+Number of Dead Nodes:1
+Lifetime:254.97547364234924
+
+***LossShortestPath_5_100***
+Average Loss:0.05841043361944042
+Average Delay:1.5719170868603451
+Total Process Energy:0.004167205439750403
+Average Process time:8.307158657975423e-05
+Total Energy:68228.58400000569
+Total Size:7176800.0
+Number of Dead Nodes:0
+Lifetime:0
+
+***DelayShortestPath_5_100***
+Average Loss:0.017130620985010708
+Average Delay:1.4779235540852134
+Total Process Energy:0.004484954355911325
+Average Process time:8.942224399385917e-05
+Total Energy:74252.59500000533
+Total Size:7098400.0
+Number of Dead Nodes:0
+Lifetime:0
+
+***EnergyShortestPath_5_100***
+Average Loss:0.03859236002093145
+Average Delay:1.5370652890294232
+Total Process Energy:0.004275248560963051
+Average Process time:7.276686658257706e-05
+Total Energy:60119.08000000075
+Total Size:6115200.0
+Number of Dead Nodes:1
+Lifetime:214.17903232574463
+
+***SDNHopCountShortestPath_5_100***
+Average Loss:0.03666666666666667
+Average Delay:1.5209707165417266
+Total Process Energy:0.004166666666666756
+Average Process time:8.305638642703786e-05
+Total Energy:68437.500000006
+Total Size:7200000.0
+Number of Dead Nodes:0
+Lifetime:0
+
+***NON-SDNHop-CountShortestPath_5_100***
+Average Loss:0.03580330840697938
+Average Delay:1.5230177113443493
+Total Process Energy:0.0041743711760708485
+Average Process time:8.323722144969023e-05
+Total Energy:67277.64300000497
+Total Size:7060800.0
+Number of Dead Nodes:0
+Lifetime:0
+
+***PathShortestPath_10_100***
+Average Loss:0.028422619047619047
+Average Delay:1.5591102980473082
+Total Process Energy:0.00444069940476251
+Average Process time:6.571421807810783e-05
+Total Energy:111042.88300000427
+Total Size:10752000.0
+Number of Dead Nodes:3
+Lifetime:127.6505720615387
+
+***LossShortestPath_10_100***
+Average Loss:0.049089906232763374
+Average Delay:1.6132997258735449
+Total Process Energy:0.0043721885150457135
+Average Process time:7.86925787452503e-05
+Total Energy:132128.9409999989
+Total Size:13053600.0
+Number of Dead Nodes:2
+Lifetime:154.59563207626343
+
+***DelayShortestPath_10_100***
+Average Loss:0.018703681919774146
+Average Delay:1.486505808562591
+Total Process Energy:0.004513821903305725
+Average Process time:8.43339269221028e-05
+Total Energy:143457.54399999947
+Total Size:13601600.0
+Number of Dead Nodes:5
+Lifetime:207.34064269065857
+
+***EnergyShortestPath_10_100***
+Average Loss:0.03648148148148148
+Average Delay:1.5475508026237892
+Total Process Energy:0.004365555555555956
+Average Process time:5.1988062637526755e-05
+Total Energy:87282.3480000045
+Total Size:8640000.0
+Number of Dead Nodes:2
+Lifetime:113.73474502563477
+
+***SDNHopCountShortestPath_10_100***
+Average Loss:0.03360649575219908
+Average Delay:1.5472646222942807
+Total Process Energy:0.004335914592888172
+Average Process time:6.350485767235358e-05
+Total Energy:106548.07200000949
+Total Size:10640800.0
+Number of Dead Nodes:2
+Lifetime:155.13842606544495
+
+***NON-SDNHop-CountShortestPath_10_100***
+Average Loss:0.03254931714719272
+Average Delay:1.547424631246938
+Total Process Energy:0.004329817905918489
+Average Process time:6.378642106057982e-05
+Total Energy:105385.86700000963
+Total Size:10544000.0
+Number of Dead Nodes:2
+Lifetime:155.2106578350067
+
+***PathShortestPath_15_100***
+Average Loss:0.028070175438596492
+Average Delay:1.5752730592002775
+Total Process Energy:0.004587688519544795
+Average Process time:5.463764174064894e-05
+Total Energy:139951.32699999012
+Total Size:12996000.0
+Number of Dead Nodes:5
+Lifetime:91.33565163612366
+
+***LossShortestPath_15_100***
+Average Loss:0.04520401813494533
+Average Delay:1.6333789250021122
+Total Process Energy:0.004478709218596679
+Average Process time:7.369686366679095e-05
+Total Energy:187934.36199996626
+Total Size:17998400.0
+Number of Dead Nodes:9
+Lifetime:104.98458218574524
+
+***DelayShortestPath_15_100***
+Average Loss:0.019597550306211724
+Average Delay:1.5083084493789616
+Total Process Energy:0.004651224846893929
+Average Process time:7.776540120925958e-05
+Total Energy:200427.12699997646
+Total Size:18288000.0
+Number of Dead Nodes:10
+Lifetime:136.4731307029724
+
+***EnergyShortestPath_15_100***
+Average Loss:0.03429695518303113
+Average Delay:1.5562949938303692
+Total Process Energy:0.004429866575436704
+Average Process time:3.808718416331289e-05
+Total Energy:96296.5940000056
+Total Size:9353600.0
+Number of Dead Nodes:4
+Lifetime:73.9985785484314
+
+***SDNHopCountShortestPath_15_100***
+Average Loss:0.031558691468890315
+Average Delay:1.557665288154935
+Total Process Energy:0.0044322001282876425
+Average Process time:5.107827436184819e-05
+Total Energy:128488.29799998837
+Total Size:12472000.0
+Number of Dead Nodes:8
+Lifetime:105.86781406402588
+
+***NON-SDNHop-CountShortestPath_15_100***
+Average Loss:0.02790787194456919
+Average Delay:1.557343417316451
+Total Process Energy:0.00443119266055078
+Average Process time:5.1319354482784896e-05
+Total Energy:128425.86899998758
+Total Size:12469600.0
+Number of Dead Nodes:8
+Lifetime:102.24553394317627
+
+***PathShortestPath_20_100***
+Average Loss:0.027952185462448684
+Average Delay:1.5762267987981762
+Total Process Energy:0.004570333252837793
+Average Process time:4.162404311794351e-05
+Total Energy:142009.30299998386
+Total Size:13251200.0
+Number of Dead Nodes:5
+Lifetime:65.27761340141296
+
+***LossShortestPath_20_100***
+Average Loss:0.04027013506753377
+Average Delay:1.653430566960588
+Total Process Energy:0.004605338383476692
+Average Process time:7.085332671444392e-05
+Total Energy:242286.48499992435
+Total Size:22388800.0
+Number of Dead Nodes:13
+Lifetime:78.23433423042297
+
+***DelayShortestPath_20_100***
+Average Loss:0.014686395759717315
+Average Delay:1.5232471971208357
+Total Process Energy:0.004754969081271432
+Average Process time:7.110024775531815e-05
+Total Energy:244965.18299995118
+Total Size:21734400.0
+Number of Dead Nodes:11
+Lifetime:103.27461099624634
+
+***EnergyShortestPath_20_100***
+Average Loss:0.030896607431340872
+Average Delay:1.5994019109901685
+Total Process Energy:0.004596392030156571
+Average Process time:3.759480046137703e-05
+Total Energy:128295.4839999895
+Total Size:11884800.0
+Number of Dead Nodes:6
+Lifetime:58.79975247383118
+
+***SDNHopCountShortestPath_20_100***
+Average Loss:0.029168536444643886
+Average Delay:1.5577203221138134
+Total Process Energy:0.004432527726136592
+Average Process time:3.817248200356793e-05
+Total Energy:128574.74299998839
+Total Size:12479200.0
+Number of Dead Nodes:8
+Lifetime:79.1888382434845
+
+***NON-SDNHop-CountShortestPath_20_100***
+Average Loss:0.028509332651495783
+Average Delay:1.5584678958962839
+Total Process Energy:0.004435054973152905
+Average Process time:3.827727439237216e-05
+Total Energy:129040.58199998841
+Total Size:12515200.0
+Number of Dead Nodes:8
+Lifetime:77.50566077232361
+
+***PathShortestPath_25_100***
+Average Loss:0.027833827893175074
+Average Delay:1.5796161119968648
+Total Process Energy:0.004615608308605356
+Average Process time:3.429262558412514e-05
+Total Energy:146292.97299998478
+Total Size:13480000.0
+Number of Dead Nodes:6
+Lifetime:54.33686399459839
+
+***LossShortestPath_25_100***
+Average Loss:0.036988339503823395
+Average Delay:1.6565178871962998
+Total Process Energy:0.004632504065602445
+Average Process time:5.889830294105541e-05
+Total Energy:252093.0839999233
+Total Size:23120800.0
+Number of Dead Nodes:16
+Lifetime:62.36960554122925
+
+***DelayShortestPath_25_100***
+Average Loss:0.013432369581062788
+Average Delay:1.5300126300581316
+Total Process Energy:0.004785463885320808
+Average Process time:6.0718186302132274e-05
+Total Energy:261889.07399994045
+Total Size:23048800.0
+Number of Dead Nodes:14
+Lifetime:82.24118661880493
+
+***EnergyShortestPath_25_100***
+Average Loss:0.026867949207041254
+Average Delay:1.5942843650181557
+Total Process Energy:0.0046458117608585555
+Average Process time:3.749013226611267e-05
+Total Energy:160638.04599995483
+Total Size:14679200.0
+Number of Dead Nodes:7
+Lifetime:49.30086851119995
+
+***SDNHopCountShortestPath_25_100***
+Average Loss:0.026261849859082757
+Average Delay:1.5579867124070104
+Total Process Energy:0.0044333845759675
+Average Process time:3.063484061376111e-05
+Total Energy:128714.01399998776
+Total Size:12489600.0
+Number of Dead Nodes:8
+Lifetime:62.35671639442444
+
+***NON-SDNHop-CountShortestPath_25_100***
+Average Loss:0.03139586930110621
+Average Delay:1.5584208839456224
+Total Process Energy:0.004434682524458351
+Average Process time:3.0514515007789506e-05
+Total Energy:128985.35399998825
+Total Size:12511200.0
+Number of Dead Nodes:8
+Lifetime:63.04345989227295
+
+***PathShortestPath_5_150***
+Average Loss:0.08881401617250674
+Average Delay:1.5345674144155865
+Total Process Energy:0.004260512129380132
+Average Process time:7.091105667860124e-05
+Total Energy:87126.41299999376
+Total Size:8904000.0
+Number of Dead Nodes:3
+Lifetime:174.72627019882202
+
+***LossShortestPath_5_150***
+Average Loss:0.12324566576247199
+Average Delay:1.594312417327197
+Total Process Energy:0.00428140110862144
+Average Process time:8.054858775928878e-05
+Total Energy:100199.10199998923
+Total Size:10174800.0
+Number of Dead Nodes:1
+Lifetime:208.4943597316742
+
+***DelayShortestPath_5_150***
+Average Loss:0.0445945945945946
+Average Delay:1.4803423314158808
+Total Process Energy:0.004500112612612716
+Average Process time:8.885681980150231e-05
+Total Energy:111931.56099999572
+Total Size:10656000.0
+Number of Dead Nodes:3
+Lifetime:277.5238265991211
+
+***EnergyShortestPath_5_150***
+Average Loss:0.09393041036043065
+Average Delay:1.5260887409597061
+Total Process Energy:0.004232641597753196
+Average Process time:6.0329211975105584e-05
+Total Energy:74611.92699999856
+Total Size:7690800.0
+Number of Dead Nodes:2
+Lifetime:137.85131812095642
+
+***SDNHopCountShortestPath_5_150***
+Average Loss:0.08377659574468085
+Average Delay:1.5355388693490228
+Total Process Energy:0.004251595744680883
+Average Process time:7.173266054984175e-05
+Total Energy:88059.17199999199
+Total Size:9024000.0
+Number of Dead Nodes:1
+Lifetime:204.51614713668823
+
+***NON-SDNHop-CountShortestPath_5_150***
+Average Loss:0.08762278978388999
+Average Delay:1.534994995891121
+Total Process Energy:0.004252390307793121
+Average Process time:7.242361580484298e-05
+Total Energy:89427.66699999203
+Total Size:9162000.0
+Number of Dead Nodes:1
+Lifetime:214.4953384399414
+
+***PathShortestPath_10_150***
+Average Loss:0.07155719836982277
+Average Delay:1.5778887522075422
+Total Process Energy:0.004575016586106154
+Average Process time:5.334056755089436e-05
+Total Energy:135840.27100000466
+Total Size:12661200.0
+Number of Dead Nodes:5
+Lifetime:90.33074855804443
+
+***LossShortestPath_10_150***
+Average Loss:0.11552661609720077
+Average Delay:1.6352462964728094
+Total Process Energy:0.004485936765792312
+Average Process time:7.36521211065927e-05
+Total Energy:187014.8270000214
+Total Size:17876400.0
+Number of Dead Nodes:9
+Lifetime:102.65662455558777
+
+***DelayShortestPath_10_150***
+Average Loss:0.04355274428411412
+Average Delay:1.5063240242823266
+Total Process Energy:0.004641299334519359
+Average Process time:7.787459758729296e-05
+Total Energy:199020.8410000148
+Total Size:18212400.0
+Number of Dead Nodes:10
+Lifetime:137.04108595848083
+
+***EnergyShortestPath_10_150***
+Average Loss:0.07595747406173946
+Average Delay:1.5575657792121427
+Total Process Energy:0.004435890867170555
+Average Process time:3.825133594152179e-05
+Total Energy:96601.03099999641
+Total Size:9368400.0
+Number of Dead Nodes:4
+Lifetime:74.90616607666016
+
+***SDNHopCountShortestPath_10_150***
+Average Loss:0.07166186359269933
+Average Delay:1.558081180888096
+Total Process Energy:0.004433717579251341
+Average Process time:5.1194908349973795e-05
+Total Energy:128728.15500000765
+Total Size:12492000.0
+Number of Dead Nodes:8
+Lifetime:108.3608410358429
+
+***NON-SDNHop-CountShortestPath_10_150***
+Average Loss:0.07006062939081897
+Average Delay:1.557156210789752
+Total Process Energy:0.004430949860456811
+Average Process time:5.078563195253308e-05
+Total Energy:128389.64200000785
+Total Size:12469200.0
+Number of Dead Nodes:8
+Lifetime:105.20522975921631
+
+***PathShortestPath_15_150***
+Average Loss:0.06719957835558679
+Average Delay:1.579148918312705
+Total Process Energy:0.004595484891075892
+Average Process time:3.842478576796171e-05
+Total Energy:147403.91500001162
+Total Size:13660800.0
+Number of Dead Nodes:6
+Lifetime:61.79544162750244
+
+***LossShortestPath_15_150***
+Average Loss:0.10116550116550116
+Average Delay:1.656090820485612
+Total Process Energy:0.004630458430458468
+Average Process time:6.56313394032532e-05
+Total Energy:252398.99100005248
+Total Size:23166000.0
+Number of Dead Nodes:16
+Lifetime:71.08395409584045
+
+***DelayShortestPath_15_150***
+Average Loss:0.03579001810188777
+Average Delay:1.5295956512418034
+Total Process Energy:0.004778277734677429
+Average Process time:6.76504099092811e-05
+Total Energy:263083.18800003966
+Total Size:23202000.0
+Number of Dead Nodes:14
+Lifetime:89.82109832763672
+
+***EnergyShortestPath_15_150***
+Average Loss:0.08041158536585366
+Average Delay:1.5585095081235838
+Total Process Energy:0.004435975609756184
+Average Process time:2.5681446368469683e-05
+Total Energy:97407.71999999597
+Total Size:9446400.0
+Number of Dead Nodes:4
+Lifetime:51.2213499546051
+
+***SDNHopCountShortestPath_15_150***
+Average Loss:0.07258375048132461
+Average Delay:1.5572815084774945
+Total Process Energy:0.004431170581440755
+Average Process time:3.3816622091851356e-05
+Total Energy:128360.83100000759
+Total Size:12465600.0
+Number of Dead Nodes:8
+Lifetime:68.24795031547546
+
+***NON-SDNHop-CountShortestPath_15_150***
+Average Loss:0.06910803537101115
+Average Delay:1.5575907950140915
+Total Process Energy:0.004432237600923328
+Average Process time:3.387666419949001e-05
+Total Energy:128598.51300000754
+Total Size:12484800.0
+Number of Dead Nodes:8
+Lifetime:68.7615909576416
+
+***PathShortestPath_20_150***
+Average Loss:0.06500570225458374
+Average Delay:1.5801904095238457
+Total Process Energy:0.004597508553382585
+Average Process time:2.8856096688053346e-05
+Total Energy:147681.2070000112
+Total Size:13678800.0
+Number of Dead Nodes:6
+Lifetime:47.4398512840271
+
+***LossShortestPath_20_150***
+Average Loss:0.09910376625395016
+Average Delay:1.6560096279346281
+Total Process Energy:0.004630057504014888
+Average Process time:4.9244586478593525e-05
+Total Energy:252344.97400004935
+Total Size:23163600.0
+Number of Dead Nodes:16
+Lifetime:52.87402582168579
+
+***DelayShortestPath_20_150***
+Average Loss:0.03254546407420995
+Average Delay:1.529827184019599
+Total Process Energy:0.004795713012944214
+Average Process time:5.054530902224876e-05
+Total Energy:260825.10700003995
+Total Size:22897200.0
+Number of Dead Nodes:18
+Lifetime:69.11712384223938
+
+***EnergyShortestPath_20_150***
+Average Loss:0.06370829594583571
+Average Delay:1.594887784686757
+Total Process Energy:0.004640509013786819
+Average Process time:3.1379661469458565e-05
+Total Energy:160721.28800003068
+Total Size:14710800.0
+Number of Dead Nodes:7
+Lifetime:41.95238733291626
+
+***SDNHopCountShortestPath_20_150***
+Average Loss:0.07455086943990777
+Average Delay:1.5578309595566127
+Total Process Energy:0.00443318282255804
+Average Process time:2.549236251139775e-05
+Total Energy:128695.74500000801
+Total Size:12490800.0
+Number of Dead Nodes:8
+Lifetime:51.52750015258789
+
+***NON-SDNHop-CountShortestPath_20_150***
+Average Loss:0.07013835511145274
+Average Delay:1.5577607107085298
+Total Process Energy:0.004432744043044429
+Average Process time:2.5412248124145474e-05
+Total Energy:128666.93600000771
+Total Size:12489600.0
+Number of Dead Nodes:8
+Lifetime:51.9448778629303
+
+***PathShortestPath_25_150***
+Average Loss:0.06540251075410412
+Average Delay:1.5794702520951256
+Total Process Energy:0.0046044245456947
+Average Process time:2.309820425103507e-05
+Total Energy:147861.24900001133
+Total Size:13669200.0
+Number of Dead Nodes:6
+Lifetime:38.043246269226074
+
+***LossShortestPath_25_150***
+Average Loss:0.1029793418457386
+Average Delay:1.6568009943789648
+Total Process Energy:0.004633239904494975
+Average Process time:3.9355083471495495e-05
+Total Energy:252082.06400005126
+Total Size:23119200.0
+Number of Dead Nodes:16
+Lifetime:41.33834958076477
+
+***DelayShortestPath_25_150***
+Average Loss:0.03627882871210158
+Average Delay:1.5285845650954468
+Total Process Energy:0.00477968385592057
+Average Process time:4.060379119584355e-05
+Total Energy:262636.6240000412
+Total Size:23154000.0
+Number of Dead Nodes:18
+Lifetime:54.49310779571533
+
+***EnergyShortestPath_25_150***
+Average Loss:0.06241274533957461
+Average Delay:1.5852990913502072
+Total Process Energy:0.004603268456927998
+Average Process time:2.468426867779364e-05
+Total Energy:158013.25400003072
+Total Size:14612400.0
+Number of Dead Nodes:7
+Lifetime:32.20145010948181
+
+***SDNHopCountShortestPath_25_150***
+Average Loss:0.07316370619299088
+Average Delay:1.5581094820488848
+Total Process Energy:0.004433605376860937
+Average Process time:2.040762660796645e-05
+Total Energy:128785.77600000828
+Total Size:12498000.0
+Number of Dead Nodes:8
+Lifetime:41.71095013618469
+
+***NON-SDNHop-CountShortestPath_25_150***
+Average Loss:0.06964081008788689
+Average Delay:1.5599418146143902
+Total Process Energy:0.004438861291555817
+Average Process time:2.0529596068514e-05
+Total Energy:129639.26600000735
+Total Size:12561600.0
+Number of Dead Nodes:8
+Lifetime:41.27312612533569
+
+***PathShortestPath_5_200***
+Average Loss:0.14262488915164057
+Average Delay:1.5562721261275316
+Total Process Energy:0.004416494235885141
+Average Process time:6.635526781818111e-05
+Total Energy:110986.68200000563
+Total Size:10825600.0
+Number of Dead Nodes:3
+Lifetime:133.69366097450256
+
+***LossShortestPath_5_200***
+Average Loss:0.22269520797859402
+Average Delay:1.6132937580943245
+Total Process Energy:0.00437180734614462
+Average Process time:7.968096579227323e-05
+Total Energy:133106.34500001353
+Total Size:13155200.0
+Number of Dead Nodes:2
+Lifetime:155.9643747806549
+
+***DelayShortestPath_5_200***
+Average Loss:0.07915012841466262
+Average Delay:1.4861947109300868
+Total Process Energy:0.004509222507588234
+Average Process time:8.641337297619149e-05
+Total Energy:144326.62600000948
+Total Size:13705600.0
+Number of Dead Nodes:5
+Lifetime:208.87452864646912
+
+***EnergyShortestPath_5_200***
+Average Loss:0.15076474872541878
+Average Delay:1.5491903608776811
+Total Process Energy:0.004376001456664162
+Average Process time:5.364748426268936e-05
+Total Energy:89020.83300000275
+Total Size:8787200.0
+Number of Dead Nodes:2
+Lifetime:110.16397976875305
+
+***SDNHopCountShortestPath_5_200***
+Average Loss:0.13807152557718425
+Average Delay:1.5459903791093401
+Total Process Energy:0.004331522559227315
+Average Process time:6.399559465963821e-05
+Total Energy:106003.10500000442
+Total Size:10603200.0
+Number of Dead Nodes:2
+Lifetime:155.89803647994995
+
+***NON-SDNHop-CountShortestPath_5_200***
+Average Loss:0.1406672678088368
+Average Delay:1.5471030728288595
+Total Process Energy:0.004335287045386152
+Average Process time:6.410095450358691e-05
+Total Energy:106555.247000005
+Total Size:10646400.0
+Number of Dead Nodes:2
+Lifetime:154.03444576263428
+
+***PathShortestPath_10_200***
+Average Loss:0.1201636469900643
+Average Delay:1.5789267193162055
+Total Process Energy:0.004600818234950431
+Average Process time:4.3815877578260976e-05
+Total Energy:147903.36000001166
+Total Size:13688000.0
+Number of Dead Nodes:6
+Lifetime:68.67508482933044
+
+***LossShortestPath_10_200***
+Average Loss:0.18837424122459753
+Average Delay:1.6602030561560435
+Total Process Energy:0.004641198205331685
+Average Process time:7.754957370446009e-05
+Total Energy:264963.1419999989
+Total Size:24249600.0
+Number of Dead Nodes:14
+Lifetime:77.62592196464539
+
+***DelayShortestPath_10_200***
+Average Loss:0.062409077684026766
+Average Delay:1.5249357406655673
+Total Process Energy:0.004767893511784036
+Average Process time:7.216076629188394e-05
+Total Energy:248710.34899999178
+Total Size:21996800.0
+Number of Dead Nodes:12
+Lifetime:103.8257052898407
+
+***EnergyShortestPath_10_200***
+Average Loss:0.12784895482130815
+Average Delay:1.591794802082106
+Total Process Energy:0.004609035738368174
+Average Process time:3.817003625349301e-05
+Total Energy:128486.97600001207
+Total Size:11864000.0
+Number of Dead Nodes:6
+Lifetime:59.893439531326294
+
+***SDNHopCountShortestPath_10_200***
+Average Loss:0.12171010399281038
+Average Delay:1.5571814202973404
+Total Process Energy:0.004430735652843778
+Average Process time:3.823649657033792e-05
+Total Energy:128300.1110000094
+Total Size:12462400.0
+Number of Dead Nodes:8
+Lifetime:78.2180323600769
+
+***NON-SDNHop-CountShortestPath_10_200***
+Average Loss:0.12654162384378212
+Average Delay:1.5566807906278461
+Total Process Energy:0.004429470709146974
+Average Process time:3.8081826390212036e-05
+Total Energy:128170.47900000965
+Total Size:12454400.0
+Number of Dead Nodes:8
+Lifetime:80.93408179283142
+
+***PathShortestPath_15_200***
+Average Loss:0.11876235896242876
+Average Delay:1.579291140868925
+Total Process Energy:0.004591601721530931
+Average Process time:2.9019686836749314e-05
+Total Energy:148249.074000012
+Total Size:13755200.0
+Number of Dead Nodes:6
+Lifetime:44.996620893478394
+
+***LossShortestPath_15_200***
+Average Loss:0.18978982792558258
+Average Delay:1.6628306294925341
+Total Process Energy:0.004659089465998038
+Average Process time:5.379965172761661e-05
+Total Energy:276682.97599998786
+Total Size:25198400.0
+Number of Dead Nodes:17
+Lifetime:52.3653302192688
+
+***DelayShortestPath_15_200***
+Average Loss:0.05981839606293755
+Average Delay:1.5284414644215714
+Total Process Energy:0.0047835308796011005
+Average Process time:5.0793828371741075e-05
+Total Energy:262077.0119999819
+Total Size:23083200.0
+Number of Dead Nodes:18
+Lifetime:68.15784978866577
+
+***EnergyShortestPath_15_200***
+Average Loss:0.09665633303808681
+Average Delay:1.5981076772975171
+Total Process Energy:0.00471235606731656
+Average Process time:3.128370732732986e-05
+Total Energy:160986.56200001983
+Total Size:14451200.0
+Number of Dead Nodes:7
+Lifetime:37.88739848136902
+
+***SDNHopCountShortestPath_15_200***
+Average Loss:0.12671364509929534
+Average Delay:1.5578902824580085
+Total Process Energy:0.004432927610506094
+Average Process time:2.549812130160622e-05
+Total Energy:128645.79900000956
+Total Size:12488000.0
+Number of Dead Nodes:8
+Lifetime:53.36869406700134
+
+***NON-SDNHop-CountShortestPath_15_200***
+Average Loss:0.12762416794674858
+Average Delay:1.5580246589511828
+Total Process Energy:0.00443330773169486
+Average Process time:2.5883381662730743e-05
+Total Energy:128775.43300000933
+Total Size:12499200.0
+Number of Dead Nodes:8
+Lifetime:52.31255865097046
+
+***PathShortestPath_20_200***
+Average Loss:0.1046651920369998
+Average Delay:1.5799353931367153
+Total Process Energy:0.004716368389302723
+Average Process time:2.5840594671361273e-05
+Total Energy:177469.30900001348
+Total Size:15913600.0
+Number of Dead Nodes:9
+Lifetime:36.80242562294006
+
+***LossShortestPath_20_200***
+Average Loss:0.1861529658592409
+Average Delay:1.663204101322596
+Total Process Energy:0.0046625977493804475
+Average Process time:4.058884766923507e-05
+Total Energy:276596.5379999908
+Total Size:25166400.0
+Number of Dead Nodes:19
+Lifetime:39.69673538208008
+
+***DelayShortestPath_20_200***
+Average Loss:0.06299874002519949
+Average Delay:1.5286106684808112
+Total Process Energy:0.004797354052919189
+Average Process time:3.770541363034255e-05
+Total Energy:260463.73499997982
+Total Size:22857600.0
+Number of Dead Nodes:18
+Lifetime:50.067330837249756
+
+***EnergyShortestPath_20_200***
+Average Loss:0.10339168490153172
+Average Delay:1.5777465164244557
+Total Process Energy:0.004612910284464226
+Average Process time:2.3231409623994123e-05
+Total Energy:158547.76200001896
+Total Size:14624000.0
+Number of Dead Nodes:7
+Lifetime:31.88423991203308
+
+***SDNHopCountShortestPath_20_200***
+Average Loss:0.12303564584131851
+Average Delay:1.5586294532565694
+Total Process Energy:0.004435543631020859
+Average Process time:1.9200266349289364e-05
+Total Energy:129106.71700000996
+Total Size:12523200.0
+Number of Dead Nodes:8
+Lifetime:39.7474844455719
+
+***NON-SDNHop-CountShortestPath_20_200***
+Average Loss:0.12151445382450754
+Average Delay:1.558292383694441
+Total Process Energy:0.004434254284983406
+Average Process time:1.910649167125738e-05
+Total Energy:128909.86700000968
+Total Size:12508800.0
+Number of Dead Nodes:8
+Lifetime:39.088955879211426
+
+***PathShortestPath_25_200***
+Average Loss:0.12009132420091324
+Average Delay:1.5804450780683048
+Total Process Energy:0.0045891552511417855
+Average Process time:1.7776624143858857e-05
+Total Energy:150957.0010000119
+Total Size:14016000.0
+Number of Dead Nodes:6
+Lifetime:28.256083726882935
+
+***LossShortestPath_25_200***
+Average Loss:0.18721576553815059
+Average Delay:1.6625788155744334
+Total Process Energy:0.004660876705406895
+Average Process time:3.2511567136314305e-05
+Total Energy:278276.99099998333
+Total Size:25331200.0
+Number of Dead Nodes:19
+Lifetime:31.500632524490356
+
+***DelayShortestPath_25_200***
+Average Loss:0.06641300588031823
+Average Delay:1.5297610299936257
+Total Process Energy:0.004779315115877068
+Average Process time:3.0437903108910287e-05
+Total Energy:262293.08499997895
+Total Size:23128000.0
+Number of Dead Nodes:14
+Lifetime:41.2339506149292
+
+***EnergyShortestPath_25_200***
+Average Loss:0.1056238442293049
+Average Delay:1.5882444813718093
+Total Process Energy:0.004649624714457041
+Average Process time:1.8835374228799555e-05
+Total Energy:161087.54400001696
+Total Size:14708800.0
+Number of Dead Nodes:7
+Lifetime:25.367421627044678
+
+***SDNHopCountShortestPath_25_200***
+Average Loss:0.12794569672131148
+Average Delay:1.5579148305904238
+Total Process Energy:0.00443301741803282
+Average Process time:1.5255379854022178e-05
+Total Energy:128698.61300000966
+Total Size:12492800.0
+Number of Dead Nodes:8
+Lifetime:30.923513174057007
+
+***NON-SDNHop-CountShortestPath_25_200***
+Average Loss:0.12243852459016394
+Average Delay:1.5577545340504069
+Total Process Energy:0.004432889344262301
+Average Process time:1.5260373621669115e-05
+Total Energy:128693.81200000961
+Total Size:12492800.0
+Number of Dead Nodes:8
+Lifetime:32.719743490219116
+
+***PathShortestPath_5_250***
+Average Loss:0.1984126984126984
+Average Delay:1.5725194515183247
+Total Process Energy:0.004549768518518244
+Average Process time:6.114555985284877e-05
+Total Energy:128841.51699999999
+Total Size:12096000.0
+Number of Dead Nodes:4
+Lifetime:98.69550848007202
+
+***LossShortestPath_5_250***
+Average Loss:0.3174978236537744
+Average Delay:1.6288154779550683
+Total Process Energy:0.004451436388508907
+Average Process time:7.936215830305045e-05
+Total Energy:166553.794
+Total Size:16082000.0
+Number of Dead Nodes:3
+Lifetime:125.01043939590454
+
+***DelayShortestPath_5_250***
+Average Loss:0.10861093651791326
+Average Delay:1.4962997810919456
+Total Process Energy:0.004576869893149148
+Average Process time:8.120628434801557e-05
+Total Energy:170760.409
+Total Size:15910000.0
+Number of Dead Nodes:5
+Lifetime:160.75524950027466
+
+***EnergyShortestPath_5_250***
+Average Loss:0.20141116100064144
+Average Delay:1.5574991991618585
+Total Process Energy:0.0044333974770150815
+Average Process time:4.6254676217265446e-05
+Total Energy:96368.735
+Total Size:9354000.0
+Number of Dead Nodes:4
+Lifetime:85.22576928138733
+
+***SDNHopCountShortestPath_5_250***
+Average Loss:0.18675111263266006
+Average Delay:1.5547016903768467
+Total Process Energy:0.004394899007189117
+Average Process time:5.816225399971416e-05
+Total Energy:119023.675
+Total Size:11684000.0
+Number of Dead Nodes:2
+Lifetime:127.07832789421082
+
+***NON-SDNHop-CountShortestPath_5_250***
+Average Loss:0.19273837801153715
+Average Delay:1.5544270616866396
+Total Process Energy:0.004399389209365243
+Average Process time:5.838913101975782e-05
+Total Energy:120241.93
+Total Size:11788000.0
+Number of Dead Nodes:2
+Lifetime:123.9128155708313
+
+***PathShortestPath_10_250***
+Average Loss:0.1794910405059479
+Average Delay:1.57818483625908
+Total Process Energy:0.004616624002409014
+Average Process time:3.388404999441687e-05
+Total Energy:144138.65899999999
+Total Size:13282000.0
+Number of Dead Nodes:6
+Lifetime:54.308685064315796
+
+***LossShortestPath_10_250***
+Average Loss:0.285894504454782
+Average Delay:1.6612634960634245
+Total Process Energy:0.0046603327288502255
+Average Process time:6.595092537940433e-05
+Total Energy:278603.107
+Total Size:25366000.0
+Number of Dead Nodes:17
+Lifetime:63.44034767150879
+
+***DelayShortestPath_10_250***
+Average Loss:0.09909987882984247
+Average Delay:1.5291160962888897
+Total Process Energy:0.004785442271075582
+Average Process time:6.139273149410959e-05
+Total Energy:262477.291
+Total Size:23108000.0
+Number of Dead Nodes:18
+Lifetime:80.71029901504517
+
+***EnergyShortestPath_10_250***
+Average Loss:0.18563981839582983
+Average Delay:1.5876993952174923
+Total Process Energy:0.004597275937447274
+Average Process time:3.0229184541762424e-05
+Total Energy:128385.34
+Total Size:11894000.0
+Number of Dead Nodes:6
+Lifetime:46.776325702667236
+
+***SDNHopCountShortestPath_10_250***
+Average Loss:0.1892108211941732
+Average Delay:1.5578187386000721
+Total Process Energy:0.004433167920601635
+Average Process time:3.080470535367004e-05
+Total Energy:128709.694
+Total Size:12494000.0
+Number of Dead Nodes:8
+Lifetime:62.641926288604736
+
+***NON-SDNHop-CountShortestPath_10_250***
+Average Loss:0.1866517643301932
+Average Delay:1.5586079239758432
+Total Process Energy:0.004435414338176334
+Average Process time:3.073153193019153e-05
+Total Energy:129123.779
+Total Size:12526000.0
+Number of Dead Nodes:8
+Lifetime:64.30350041389465
+
+***PathShortestPath_15_250***
+Average Loss:0.17664276306161275
+Average Delay:1.5799226847332113
+Total Process Energy:0.004608810185862405
+Average Process time:2.321150462763181e-05
+Total Energy:147985.492
+Total Size:13666000.0
+Number of Dead Nodes:6
+Lifetime:40.04252743721008
+
+***LossShortestPath_15_250***
+Average Loss:0.2782156368221942
+Average Delay:1.6623729061263741
+Total Process Energy:0.004668032786885763
+Average Process time:4.347505348317299e-05
+Total Energy:279299.228
+Total Size:25376000.0
+Number of Dead Nodes:19
+Lifetime:39.86757135391235
+
+***DelayShortestPath_15_250***
+Average Loss:0.09432820335466022
+Average Delay:1.5287152428820519
+Total Process Energy:0.0047811689434556015
+Average Process time:4.0707408919211624e-05
+Total Energy:262453.299
+Total Size:23132000.0
+Number of Dead Nodes:18
+Lifetime:54.13940453529358
+
+***EnergyShortestPath_15_250***
+Average Loss:0.15349027078514083
+Average Delay:1.5933799996124598
+Total Process Energy:0.004680500748400911
+Average Process time:2.5312981098972308e-05
+Total Energy:162322.397
+Total Size:14698000.0
+Number of Dead Nodes:7
+Lifetime:35.21487784385681
+
+***SDNHopCountShortestPath_15_250***
+Average Loss:0.17926946491509133
+Average Delay:1.5575503858423314
+Total Process Energy:0.004432393463633184
+Average Process time:2.054200542005296e-05
+Total Energy:128577.667
+Total Size:12484000.0
+Number of Dead Nodes:8
+Lifetime:42.084980964660645
+
+***NON-SDNHop-CountShortestPath_15_250***
+Average Loss:0.18731069663637812
+Average Delay:1.5592400475245594
+Total Process Energy:0.004437111429937572
+Average Process time:2.0588564891813424e-05
+Total Energy:129393.834
+Total Size:12546000.0
+Number of Dead Nodes:8
+Lifetime:41.73570108413696
+
+***PathShortestPath_20_250***
+Average Loss:0.19197125898156825
+Average Delay:1.5737510024723387
+Total Process Energy:0.004542642924085944
+Average Process time:1.6096007075556212e-05
+Total Energy:136109.082
+Total Size:12804000.0
+Number of Dead Nodes:5
+Lifetime:31.122406482696533
+
+***LossShortestPath_20_250***
+Average Loss:0.2831215970961887
+Average Delay:1.6625500187471363
+Total Process Energy:0.004662353034009931
+Average Process time:3.25358240424618e-05
+Total Energy:278537.086
+Total Size:25346000.0
+Number of Dead Nodes:19
+Lifetime:30.60715413093567
+
+***DelayShortestPath_20_250***
+Average Loss:0.09481712601837407
+Average Delay:1.5297097769789432
+Total Process Energy:0.004784798058589629
+Average Process time:3.0447460248218543e-05
+Total Energy:262069.207
+Total Size:23076000.0
+Number of Dead Nodes:14
+Lifetime:41.234535217285156
+
+***EnergyShortestPath_20_250***
+Average Loss:0.15309180059929176
+Average Delay:1.5895669702966753
+Total Process Energy:0.004654317624625199
+Average Process time:1.8836665570634716e-05
+Total Energy:161014.172
+Total Size:14684000.0
+Number of Dead Nodes:7
+Lifetime:25.59741997718811
+
+***SDNHopCountShortestPath_20_250***
+Average Loss:0.18398718975180145
+Average Delay:1.557784918745286
+Total Process Energy:0.004432826261008549
+Average Process time:1.5291598458963043e-05
+Total Energy:128655.683
+Total Size:12490000.0
+Number of Dead Nodes:8
+Lifetime:31.258702993392944
+
+***NON-SDNHop-CountShortestPath_20_250***
+Average Loss:0.1922770065422052
+Average Delay:1.5588130846161259
+Total Process Energy:0.004436093824796297
+Average Process time:1.53824319580099e-05
+Total Energy:129231.80099999999
+Total Size:12534000.0
+Number of Dead Nodes:8
+Lifetime:30.922889232635498
+
+***PathShortestPath_25_250***
+Average Loss:0.16458852867830423
+Average Delay:1.5912779657129799
+Total Process Energy:0.0046960099750624675
+Average Process time:1.660137330939838e-05
+Total Energy:177889.662
+Total Size:16040000.0
+Number of Dead Nodes:9
+Lifetime:24.212251901626587
+
+***LossShortestPath_25_250***
+Average Loss:0.28181602467768724
+Average Delay:1.662670354625709
+Total Process Energy:0.004660919085660614
+Average Process time:2.6009129324449036e-05
+Total Energy:277768.928
+Total Size:25286000.0
+Number of Dead Nodes:19
+Lifetime:25.125221967697144
+
+***DelayShortestPath_25_250***
+Average Loss:0.09176613042726171
+Average Delay:1.5289630587185696
+Total Process Energy:0.004787839474140062
+Average Process time:2.4465549481562732e-05
+Total Energy:262825.357
+Total Size:23124000.0
+Number of Dead Nodes:19
+Lifetime:32.493393659591675
+
+***EnergyShortestPath_25_250***
+Average Loss:0.15980432123929883
+Average Delay:1.5896126895014906
+Total Process Energy:0.00465484440820735
+Average Process time:1.5100086840375876e-05
+Total Energy:161410.255
+Total Size:14718000.0
+Number of Dead Nodes:8
+Lifetime:20.600715398788452
+
+***SDNHopCountShortestPath_25_250***
+Average Loss:0.19592098924040469
+Average Delay:1.5566145051857792
+Total Process Energy:0.004429420266580742
+Average Process time:1.2232394202229335e-05
+Total Energy:128157.582
+Total Size:12454000.0
+Number of Dead Nodes:8
+Lifetime:25.5859637260437
+
+***NON-SDNHop-CountShortestPath_25_250***
+Average Loss:0.1960627400768246
+Average Delay:1.5578325965870783
+Total Process Energy:0.004432778489116256
+Average Process time:1.2228394945896271e-05
+Total Energy:128715.696
+Total Size:12496000.0
+Number of Dead Nodes:8
+Lifetime:25.498552799224854
+
+***PathShortestPath_5_300***
+Average Loss:0.26856926856926855
+Average Delay:1.5749114793531545
+Total Process Energy:0.004561141561141387
+Average Process time:5.384042192435854e-05
+Total Energy:135686.53299999397
+Total Size:12698400.0
+Number of Dead Nodes:5
+Lifetime:85.27878999710083
+
+***LossShortestPath_5_300***
+Average Loss:0.4073599179381972
+Average Delay:1.6392740173315
+Total Process Energy:0.0045150660341068995
+Average Process time:7.836700720732486e-05
+Total Energy:197416.01299998007
+Total Size:18717600.0
+Number of Dead Nodes:9
+Lifetime:102.4006450176239
+
+***DelayShortestPath_5_300***
+Average Loss:0.15129101667563205
+Average Delay:1.5058822066576198
+Total Process Energy:0.004633808499193221
+Average Process time:7.644904746532656e-05
+Total Energy:194585.65699998543
+Total Size:17846400.0
+Number of Dead Nodes:10
+Lifetime:141.19998741149902
+
+***EnergyShortestPath_5_300***
+Average Loss:0.28586091865537594
+Average Delay:1.5578523481486417
+Total Process Energy:0.004433410315627436
+Average Process time:3.848749941523621e-05
+Total Energy:96353.27699999764
+Total Size:9352800.0
+Number of Dead Nodes:4
+Lifetime:73.86285376548767
+
+***SDNHopCountShortestPath_5_300***
+Average Loss:0.24740084713130536
+Average Delay:1.5573339765530227
+Total Process Energy:0.0044312668463610105
+Average Process time:5.1192455474060886e-05
+Total Energy:128341.41599999301
+Total Size:12465600.0
+Number of Dead Nodes:8
+Lifetime:102.62295079231262
+
+***NON-SDNHop-CountShortestPath_5_300***
+Average Loss:0.2507182532081977
+Average Delay:1.5586565252314228
+Total Process Energy:0.004435740279639711
+Average Process time:5.383072342225456e-05
+Total Energy:129176.75899999366
+Total Size:12530400.0
+Number of Dead Nodes:8
+Lifetime:105.45835947990417
+
+***PathShortestPath_10_300***
+Average Loss:0.24842326559215136
+Average Delay:1.579877528862544
+Total Process Energy:0.004603538892781837
+Average Process time:2.9137436732773463e-05
+Total Energy:148123.0769999923
+Total Size:13699200.0
+Number of Dead Nodes:6
+Lifetime:48.04339575767517
+
+***LossShortestPath_10_300***
+Average Loss:0.39094296359988534
+Average Delay:1.6619617348738207
+Total Process Energy:0.004653291296455891
+Average Process time:5.407727990372078e-05
+Total Energy:275369.5060000089
+Total Size:25120800.0
+Number of Dead Nodes:17
+Lifetime:52.30634641647339
+
+***DelayShortestPath_10_300***
+Average Loss:0.12670949026108577
+Average Delay:1.5291018385733495
+Total Process Energy:0.0047747617074186755
+Average Process time:5.0869065634411904e-05
+Total Energy:262370.8860000136
+Total Size:23164800.0
+Number of Dead Nodes:14
+Lifetime:64.84836053848267
+
+***EnergyShortestPath_10_300***
+Average Loss:0.302647412755716
+Average Delay:1.5960840310989226
+Total Process Energy:0.004576213397512907
+Average Process time:2.5282568745328126e-05
+Total Energy:128406.01699999238
+Total Size:11966400.0
+Number of Dead Nodes:6
+Lifetime:38.839399337768555
+
+***SDNHopCountShortestPath_10_300***
+Average Loss:0.25384024577572967
+Average Delay:1.5579831223005363
+Total Process Energy:0.00443356374807967
+Average Process time:2.5614913226568205e-05
+Total Energy:128773.48999999354
+Total Size:12499200.0
+Number of Dead Nodes:8
+Lifetime:50.684627294540405
+
+***NON-SDNHop-CountShortestPath_10_300***
+Average Loss:0.251201230059581
+Average Delay:1.5576366730932258
+Total Process Energy:0.004432250624639438
+Average Process time:2.5529893921579235e-05
+Total Energy:128600.6609999936
+Total Size:12487200.0
+Number of Dead Nodes:8
+Lifetime:51.678998708724976
+
+***PathShortestPath_15_300***
+Average Loss:0.23311976343026122
+Average Delay:1.587932162027789
+Total Process Energy:0.0047033021192704125
+Average Process time:2.1103182910467928e-05
+Total Energy:162331.02899999256
+Total Size:14608800.0
+Number of Dead Nodes:8
+Lifetime:32.93685817718506
+
+***LossShortestPath_15_300***
+Average Loss:0.37731590331985326
+Average Delay:1.6615448644154307
+Total Process Energy:0.004668014671306689
+Average Process time:3.6475899707629896e-05
+Total Energy:280864.0350000076
+Total Size:25519200.0
+Number of Dead Nodes:19
+Lifetime:35.50413703918457
+
+***DelayShortestPath_15_300***
+Average Loss:0.13689673066943436
+Average Delay:1.5293924843870823
+Total Process Energy:0.004785365853659053
+Average Process time:3.394733587004265e-05
+Total Energy:262644.5070000122
+Total Size:23124000.0
+Number of Dead Nodes:18
+Lifetime:46.06043362617493
+
+***EnergyShortestPath_15_300***
+Average Loss:0.20645792563600782
+Average Delay:1.577959088792127
+Total Process Energy:0.004610893672537145
+Average Process time:2.081866065929031e-05
+Total Energy:159450.67399998763
+Total Size:14716800.0
+Number of Dead Nodes:7
+Lifetime:28.222811460494995
+
+***SDNHopCountShortestPath_15_300***
+Average Loss:0.24894271434063822
+Average Delay:1.5575148064635416
+Total Process Energy:0.004431949250288153
+Average Process time:1.7012657106962036e-05
+Total Energy:128564.65499999333
+Total Size:12484800.0
+Number of Dead Nodes:8
+Lifetime:34.83698487281799
+
+***NON-SDNHop-CountShortestPath_15_300***
+Average Loss:0.25894052400076495
+Average Delay:1.5593999508372172
+Total Process Energy:0.004437559762860762
+Average Process time:1.709758792410932e-05
+Total Energy:129443.2039999935
+Total Size:12549600.0
+Number of Dead Nodes:8
+Lifetime:34.246633768081665
+
+***PathShortestPath_20_300***
+Average Loss:0.2513049962714392
+Average Delay:1.5779771552944275
+Total Process Energy:0.004576621923937195
+Average Process time:1.3568272053001386e-05
+Total Energy:138156.54899999435
+Total Size:12873600.0
+Number of Dead Nodes:5
+Lifetime:24.381099224090576
+
+***LossShortestPath_20_300***
+Average Loss:0.38779191190430984
+Average Delay:1.6627948126445617
+Total Process Energy:0.00466347066641388
+Average Process time:2.718927638335513e-05
+Total Energy:277904.3250000096
+Total Size:25281600.0
+Number of Dead Nodes:17
+Lifetime:25.601056337356567
+
+***DelayShortestPath_20_300***
+Average Loss:0.128003314001657
+Average Delay:1.5286307463899282
+Total Process Energy:0.004774544324772673
+Average Process time:2.551147595866133e-05
+Total Energy:262464.50300001126
+Total Size:23174400.0
+Number of Dead Nodes:14
+Lifetime:33.64597201347351
+
+***EnergyShortestPath_20_300***
+Average Loss:0.20884121566715425
+Average Delay:1.588067346674791
+Total Process Energy:0.004652527222492698
+Average Process time:1.579007751903644e-05
+Total Energy:161841.42699998812
+Total Size:14767200.0
+Number of Dead Nodes:7
+Lifetime:22.77033233642578
+
+***SDNHopCountShortestPath_20_300***
+Average Loss:0.26167687595712097
+Average Delay:1.5590057748603696
+Total Process Energy:0.004436447166921686
+Average Process time:1.2863049812681497e-05
+Total Energy:129277.57599999361
+Total Size:12537600.0
+Number of Dead Nodes:8
+Lifetime:25.45017433166504
+
+***NON-SDNHop-CountShortestPath_20_300***
+Average Loss:0.2508149568552253
+Average Delay:1.5583730100556268
+Total Process Energy:0.004434707574304684
+Average Process time:1.2919169859403504e-05
+Total Energy:128989.5269999935
+Total Size:12516000.0
+Number of Dead Nodes:8
+Lifetime:25.515754461288452
+
+***PathShortestPath_25_300***
+Average Loss:0.2619139123750961
+Average Delay:1.5787020938036505
+Total Process Energy:0.004572252113758505
+Average Process time:1.0493020712404074e-05
+Total Energy:133871.79399999633
+Total Size:12489600.0
+Number of Dead Nodes:5
+Lifetime:21.718608617782593
+
+***LossShortestPath_25_300***
+Average Loss:0.39030803906836964
+Average Delay:1.6623007292154819
+Total Process Energy:0.00466885800150305
+Average Process time:2.1941234793590673e-05
+Total Energy:281324.9140000093
+Total Size:25555200.0
+Number of Dead Nodes:17
+Lifetime:20.102746963500977
+
+***DelayShortestPath_25_300***
+Average Loss:0.13353973168214656
+Average Delay:1.5285058127577058
+Total Process Energy:0.004768833849329759
+Average Process time:2.0358213807946564e-05
+Total Energy:262990.2100000162
+Total Size:23256000.0
+Number of Dead Nodes:14
+Lifetime:27.353590965270996
+
+***EnergyShortestPath_25_300***
+Average Loss:0.20504226173127368
+Average Delay:1.5846162539294868
+Total Process Energy:0.004674147478868668
+Average Process time:1.4144619629065046e-05
+Total Energy:181558.4739999859
+Total Size:16468800.0
+Number of Dead Nodes:9
+Lifetime:17.661316394805908
+
+***SDNHopCountShortestPath_25_300***
+Average Loss:0.2523580365736285
+Average Delay:1.556873316971404
+Total Process Energy:0.004430606352261567
+Average Process time:1.0168050929931955e-05
+Total Energy:128341.41699999341
+Total Size:12468000.0
+Number of Dead Nodes:8
+Lifetime:20.76905846595764
+
+***NON-SDNHop-CountShortestPath_25_300***
+Average Loss:0.24851731394681462
+Average Delay:1.5591888519265407
+Total Process Energy:0.004437153242777667
+Average Process time:1.0561451362815141e-05
+Total Energy:129378.39299999374
+Total Size:12544800.0
+Number of Dead Nodes:8
+Lifetime:20.87624716758728
